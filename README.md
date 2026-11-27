@@ -47,7 +47,7 @@ The project is designed primarily for AI workflows, allowing Large Language Mode
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/abdeljalilsen-cmd/n8n-scraper
 
 cd scraper
 ```
